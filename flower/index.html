@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <title>Magdoline Brand</title>
+</head>
+<body>
+    <header>
+        <div class="navbar">
+<img src="./image/Purple_Simple_Flower_Shop_Logo-removebg-preview.png" class="logo">            <nav>
+                <ul>
+                    <li><a href="#my">من نحن</a></li>
+                    <li><a href="#menu">متجر</a></li>
+                    <li><a href="#">الرئيسية</a></li>
+                    
+                </ul>
+            </nav>
+        </div>
+        <div class="content">
+            <p class="subtitle">Forever fresh,beautifully real</p>
+            <h1>Magdoline</h1>
+            <p class="arabic-text">أناقةٌ خالدة تفيض بالحياة</P>
+        </div>
+    </header>
+    <section id="menu">
+        <h2 class="title">Our special product</h2>
+        
+        <!-- الحاوية الرئيسية للمنتجات -->
+        <div class="container">
+            
+            <!-- الصف الأول (3 صور) -->
+            <div class="image-item">
+                <img src="./image/image1.jpeg" class="img" alt="photo 1">
+            </div>
+
+            <div class="image-item">
+                <img src="./image/image2.jpeg" class="img" alt="photo 2">
+            </div>
+
+            <div class="image-item">
+                <img src="./image/image3.jpeg" class="img" alt="photo 3">
+            </div>
+
+            <!-- الصف الثاني (3 صور) -->
+            <div class="image-item">
+                <img src="./image/image16.jpeg" class="img" alt="photo 4">
+            </div>
+
+            <div class="image-item">
+                <img src="./image/image15.jpeg" class="img" alt="photo 5">
+            </div>
+
+            <div class="image-item">
+                <img src="./image/image11.jpeg" class="img" alt="photo 6">
+                    <!-- ملحوظة: لو عاوزة تغيري الكلاس لـ item-info عشان التنسيق يظبط زي الباقيين -->
+            </div>
+
+            <!-- الصف الثالث (3 صور) -->
+            <div class="image-item">
+                <img src="./image/image10.jpeg" class="img" alt="photo 7">
+            </div>
+
+            <div class="image-item">
+                <!-- يمكنك تغيير اسم الصورة هنا للرقم المتوفر عندك، مثلاً image1 أو image2 لو الصور مكررة -->
+                <img src="./image/image8.jpeg" class="img" alt="photo 8">
+            </div>
+
+            <div class="image-item">
+                <img src="./image/image7.jpeg" class="img" alt="photo 9">
+            
+            </div>
+            <div class="image-item">
+                <img src="./image/image19.jpeg" class="img" alt="photo 9">
+            </div>
+            <div class="image-item">
+                <img src="./image/image17.jpeg" class="img" alt="photo 9">
+            </div>
+            <div class="image-item">
+                <img src="./image/image16.jpeg" class="img" alt="photo 9">
+            </div>
+
+        </div>
+    </section>
+</head>
+<body>
+    <section id="my">
+    <div class="about-container">
+        <div class="brand-logo">ماجدولين براند</div>
+        <div class="brand-sub">MAGDOLINE BRAND</div>
+        
+        <div class="line-divider"></div>
+        
+        <h1 class="about-title">مَنْ نَحْنُ</h1>
+        
+        <p class="about-text">
+            <strong>ماجدولين براند</strong> هو براند متخصص في تصميم وتنسيق ورد الستان اليدوي، حيث نجمع بين الأناقة والإبداع لنقدم قطعًا مميزة تدوم طويلًا وتحافظ على جمالها مع الوقت. 💌
+        </p>
+        
+        <p class="about-text">
+            نؤمن أن كل هدية تحمل رسالة، لذلك نهتم بأدق التفاصيل في كل تصميم لنصنع وردًا يعبر عن مشاعركم ويجعل مناسباتكم أكثر تميزًا. 🤩
+        </p>
+        
+        <p class="about-text">
+            هدفنا هو تقديم منتجات عالية الجودة بتصميمات عصرية تناسب مختلف المناسبات، مع الاهتمام بالتفاصيل التي تجعل كل قطعة فريدة من نوعها ومبهرة. ♥️
+        </p>
+        
+        <div class="brand-signature">
+            ✨ صنع بحب... ليبقى أثره دائمًا 🌷
+        </div>
+    </div>
+    </section>
+    <!-- شاشة التحميل الافتتاحية المستوحاة من التصميم الفاخر -->
+<div id="preloader">
+    <div class="loader-content">
+        <!-- دائرة التحميل الأنيقة والناعمة جداً -->
+        <div class="minimal-spinner"></div>
+        
+        <!-- اسم البراند والجملة التوضيحية -->
+        <h2 class="loader-brand">Magdoline</h2>
+        <p class="loader-status">جاري تجهيز الزهور...</p>
+    </div>
+</div>
+<script>
+    // التعديل ده بيخلي الشاشة تختفي أول ما هيكل الموقع يجهز (أسرع بكتير)
+    document.addEventListener('DOMContentLoaded', function() {
+        // بنعمل تأخير بسيط مقداره ثانية واحدة (1000 مللي ثانية) فقط للمظهر الجمالي
+        setTimeout(function() {
+            const preloader = document.getElementById('preloader');
+            preloader.classList.add('preloader-hidden');
+        }, 1000); 
+    });
+</script>
+</body>
+</html>
